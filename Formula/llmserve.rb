@@ -1,26 +1,26 @@
 class Llmserve < Formula
   desc "TUI for serving local LLM models — pick a model, pick a backend, serve it"
   homepage "https://github.com/AlexsJones/llmserve"
-  version "0.0.8"
+  version "0.0.9"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/AlexsJones/llmserve/releases/download/v#{version}/llmserve-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "3d452892d28913e5bb5aa7d99d55cd362520236f30a0ad20e66eb2cc0d2db9ff"
+      sha256 "dffe9e0abc186337b640962b95ae9345badf3e803f45909cf1ae1413ea9ed20b"
     else
       url "https://github.com/AlexsJones/llmserve/releases/download/v#{version}/llmserve-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "157484a2d0bf071f830ff2e6d26f276a92687baba50223593058d3c107ad7480"
+      sha256 "105a609dc287a20b8e436b9d0ef3e959689d010f7e55b8a6cc4708c4dc0bb270"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/AlexsJones/llmserve/releases/download/v#{version}/llmserve-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "ec4ea2d8857c00404724b0f8723af522989844206261b7343b4c938488184106"
+      sha256 "bfb28a85687e84a3c6e8bb08ff059ccc470f78e668b2b4c6e0529e2284f37fa9"
     else
       url "https://github.com/AlexsJones/llmserve/releases/download/v#{version}/llmserve-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "0d726b1f872902bca270680ff0d71237016360ff9fe255241527ad60a55ca261"
+      sha256 "5c51937b74a21b67375950c700be60f719de2a517538c8af640d8baf4a9ddc98"
     end
   end
 
